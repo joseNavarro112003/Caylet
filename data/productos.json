@@ -1,0 +1,74 @@
+[
+  {
+    "nombre": "Enlace recto (Unión)",
+    "categoria": "Accesorios HDPE",
+    "medidas": "20x20 hasta 110x110",
+    "imagen": "image/producto-hdpe.jpg"
+  },
+  {
+    "nombre": "Adaptador rosca hembra",
+    "categoria": "Accesorios HDPE",
+    "medidas": "20x1/2 hasta 110x4",
+    "imagen": "image/producto-riego.jpg"
+  },
+  {
+    "nombre": "Adaptador rosca macho",
+    "categoria": "Accesorios para Riego por Goteo",
+    "medidas": "20x1/2 hasta 110x4",
+    "imagen": "image/producto-riego.jpg"
+  },
+  {
+    "nombre": "Enlace recto reducido",
+    "categoria": "Accesorios para Riego por Goteo",
+    "medidas": "25x20 hasta 110x90",
+    "imagen": "image/producto-hdpe.jpg"
+  },
+  {
+    "nombre": "Válvula de bola",
+    "categoria": "Válvulas",
+    "medidas": "1/2 hasta 4",
+    "imagen": "image/producto-valvulas.jpg"
+  },
+  {
+    "nombre": "Válvula check",
+    "categoria": "Válvulas",
+    "medidas": "1/2 hasta 2",
+    "imagen": "image/producto-valvulas.jpg"
+  },
+  {
+    "nombre": "Cinta de riego",
+    "categoria": "Riego por Goteo",
+    "medidas": "8mil a 16mil",
+    "imagen": "image/producto-riego.jpg"
+  },
+  {
+    "nombre": "Gotero autocompensado",
+    "categoria": "Riego por Goteo",
+    "medidas": "2, 4 y 8 L/h",
+    "imagen": "image/producto-riego.jpg"
+  },
+  {
+    "nombre": "Geomembrana HDPE",
+    "categoria": "Geomembranas",
+    "medidas": "0.5mm a 2.0mm",
+    "imagen": "image/producto-geomembrana.jpg"
+  },
+  {
+    "nombre": "Geotextil no tejido",
+    "categoria": "Geomembranas",
+    "medidas": "150gr a 300gr",
+    "imagen": "image/producto-geomembrana.jpg"
+  },
+  {
+    "nombre": "Codo 90° HDPE",
+    "categoria": "Accesorios HDPE",
+    "medidas": "20 hasta 160",
+    "imagen": "image/producto-hdpe.jpg"
+  },
+  {
+    "nombre": "Tee HDPE",
+    "categoria": "Accesorios HDPE",
+    "medidas": "20 hasta 160",
+    "imagen": "image/producto-hdpe.jpg"
+  }
+]
